@@ -1,0 +1,23 @@
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Dependencies & build caches
+node_modules/
+apps/admin-web/node_modules/
+apps/admin-web/dist/
+.vite/
+
+# Local Supabase temp state
+supabase/.branches/
+supabase/.temp/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
+
+# Input archive (already extracted under prakut.com/)
+prakut.com.zip
